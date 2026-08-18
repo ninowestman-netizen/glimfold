@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+
+# Runtime data store (created at runtime; not committed)
+server/data/*.json
+!server/data/.gitkeep
